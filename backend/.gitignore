@@ -1,0 +1,17 @@
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+
+# DB Data (Just in case you ever use local SQLite)
+*.db
+*.sqlite3

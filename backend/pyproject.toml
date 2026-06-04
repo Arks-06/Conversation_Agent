@@ -1,0 +1,22 @@
+[project]
+name = "backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "agno>=2.6.7",
+    "elevenlabs>=2.48.0",
+    "fastapi[standard]>=0.136.1",
+    "groq>=1.2.0",
+    "pgvector>=0.4.2",
+    "psycopg>=3.3.4",
+    "psycopg-binary>=3.3.4",
+    "psycopg2-binary>=2.9.12",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.5.1",
+    "sqlalchemy>=2.0.50",
+    "tavily-python>=0.7.25",
+    "uvicorn>=0.47.0",
+    "websockets>=16.0",
+]
